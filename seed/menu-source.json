@@ -1,0 +1,4183 @@
+{
+  "categories": [
+    {
+      "dishes": [
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Espresso",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Μονός",
+                  "pricing": {
+                    "takeAway": 150
+                  }
+                },
+                {
+                  "name": "Διπλός",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                },
+                {
+                  "name": "Τετραπλος",
+                  "pricing": {
+                    "takeAway": 300
+                  }
+                }
+              ],
+              "name": "Επιλογή ",
+              "type": "variation"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς  Μέτριο"
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς Γλυκό"
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Γάλα βρώμης ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                },
+                {
+                  "name": "Λούγκο"
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα "
+                },
+                {
+                  "name": "Σοκολάτα"
+                }
+              ],
+              "name": "Σκόνη",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 0,
+            "takeAway": 0
+          },
+          "pricingDisplayType": "optionPrices",
+          "uniqueId": "B856626C-69A3-4A64-BA6B-6E775C8348DA",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Macchiato",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Ζεστό"
+                },
+                {
+                  "name": "Παγωμένο"
+                }
+              ],
+              "name": "Θερμοκρασία",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό"
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Βρώμης ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σοκολάτα"
+                },
+                {
+                  "name": "Κανέλα "
+                }
+              ],
+              "name": "Σκόνη",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμελέ ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C0E9B98D-663F-4B38-BE85-96D51D5DF4F0",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Americano",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Ζεστό"
+                },
+                {
+                  "name": "Παγωμένο"
+                }
+              ],
+              "name": "Θερμοκρασία ",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό"
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Βρώμης",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα"
+                },
+                {
+                  "name": "Σοκολάτα"
+                }
+              ],
+              "name": "Σκόνη",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 200,
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4FD9BF8E-7A0C-46D8-BA45-896CB957D740",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Latte",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Ζεστό"
+                },
+                {
+                  "name": "Παγωμένο"
+                }
+              ],
+              "name": "Θερμοκρασία",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό "
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Βρώμης",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                },
+                {
+                  "name": "Τετραπλος ",
+                  "pricing": {
+                    "takeAway": 101
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα "
+                },
+                {
+                  "name": "Σοκολάτα "
+                }
+              ],
+              "name": "Σκόνη ",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 280,
+            "takeAway": 280
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3C3E3797-E763-49AC-95D6-D5DD3C889DFC",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Cappuccino",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Μονός",
+                  "pricing": {
+                    "takeAway": 220
+                  }
+                },
+                {
+                  "name": "Διπλός",
+                  "pricing": {
+                    "takeAway": 250
+                  }
+                },
+                {
+                  "name": "Τετραπλος ",
+                  "pricing": {
+                    "takeAway": 350
+                  }
+                }
+              ],
+              "name": "Επιλογή",
+              "type": "variation"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο"
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό"
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Βρώμης",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα"
+                },
+                {
+                  "name": "Σοκολάτα"
+                }
+              ],
+              "name": "Σκόνη ",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                },
+                {
+                  "name": "Τετραπλος",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 0,
+            "takeAway": 0
+          },
+          "pricingDisplayType": "optionPrices",
+          "uniqueId": "982D36D2-C3FB-4CE9-84B5-484B84C8DADA",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Freddo Cappuccino",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο"
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό "
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Φυτική κρέμα",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Βρώμης ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                },
+                {
+                  "name": "Τετραπλος ",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα "
+                },
+                {
+                  "name": "Σοκολάτα "
+                }
+              ],
+              "name": "Σκόνη ",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Πολύ πάγο "
+                },
+                {
+                  "name": "Λίγο πάγο "
+                }
+              ],
+              "name": "Πάγος ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "DB525D48-3D9D-41B8-9076-6798B6A7BF3D",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Freddo Espresso",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό"
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Βρώμης ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                },
+                {
+                  "name": "Τετραπλος ",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Πολύ πάγο "
+                },
+                {
+                  "name": "Λίγο πάγο "
+                }
+              ],
+              "name": "Πάγος",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα "
+                },
+                {
+                  "name": "Σοκολάτα "
+                }
+              ],
+              "name": "Σκόνη ",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "0644B662-171C-4BED-A270-DBD576A3ED33",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Nes / Frappe",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Φραπέ "
+                },
+                {
+                  "name": "Νεσκαφέ "
+                }
+              ],
+              "name": "Θερμοκρασία ",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό "
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Βρώμης ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Αρακά",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κανέλα "
+                },
+                {
+                  "name": "Σοκολάτα"
+                }
+              ],
+              "name": "Σκόνη ",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λίγο πάγο "
+                },
+                {
+                  "name": "Πολύ παγο "
+                }
+              ],
+              "name": "Πάγος ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 200,
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "AF747E5E-54DD-438D-BCB1-11A067DB2BE7",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Καφές φίλτρου",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό "
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                },
+                {
+                  "name": "Βρώμης ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Αμυγδάλου ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Αρακά ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "A66030E7-ED0A-4E41-83A1-8045FEB43284",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Ελληνικός καφές",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Μονός",
+                  "pricing": {
+                    "takeAway": 150
+                  }
+                },
+                {
+                  "name": "Διπλός",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                }
+              ],
+              "name": "Επιλογή",
+              "type": "variation"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σκέτος"
+                },
+                {
+                  "name": "Με ολίγη"
+                },
+                {
+                  "name": "Προς μέτριο "
+                },
+                {
+                  "name": "Μέτριος"
+                },
+                {
+                  "name": "Μέτριο προς γλυκό"
+                },
+                {
+                  "name": "Γλυκός"
+                },
+                {
+                  "name": "Πολύ γλυκός"
+                }
+              ],
+              "name": "Γλυκύτητα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκή ζάχαρη"
+                },
+                {
+                  "name": "Μαύρη ζάχαρη"
+                },
+                {
+                  "name": "Στέβια"
+                },
+                {
+                  "name": "Ζαχαρίνη"
+                },
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Χωρίς γλυκαντικό"
+                }
+              ],
+              "name": "Γλυκαντικό",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωρίς γάλα"
+                },
+                {
+                  "name": "Εβαπορέ"
+                },
+                {
+                  "name": "Φρέσκο γάλα"
+                }
+              ],
+              "name": "Γάλα",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ντεκαφ",
+                  "pricing": {
+                    "eatIn": 50,
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Επιπλέον επιλογές",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 0,
+            "takeAway": 0
+          },
+          "pricingDisplayType": "optionPrices",
+          "uniqueId": "27C20223-4A0D-461E-8258-3993C462A261",
+          "vatCategory": "softDrink"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Φρεντοτσινο ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Καραμέλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σοκολάτα",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 30
+                  }
+                }
+              ],
+              "name": "Σιρόπι ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "EFF31615-02FF-46D4-8DC5-043FBD363FEC",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Μοκατσινο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "830A4501-633A-4288-B7A2-E75CA38693F3",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Καφέδες",
+      "uniqueId": "B167FD59-6DC3-4F66-99E9-AA9DDCA27576",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα κλασική",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Σιρόπι  βανίλια ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Σιρόπι καραμέλα ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Σιρόπι σοκολάτα ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                },
+                {
+                  "name": "Σιρόπι φράουλα ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Θερμοκρασία ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 280,
+            "takeAway": 280
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C5CB9023-6389-48EB-9BCF-5F9252433E04",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα Oreo",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "8FB0E2BF-5691-4980-8487-92A5B53F4B80",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα banana",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4BC7997F-8EB5-41AB-8126-4D246A66A084",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα Lotus",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "2BFD4DB0-949A-4D00-821F-98388077449C",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα strawberry vanilla",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "E2AD86F1-3846-4D82-BF0E-CEC280845B0F",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα φιστίκι",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4C063CB9-F7E2-4E0D-B2A5-F55B64069EC0",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα Bueno",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διαφορα",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "2F64458B-3EBA-4363-ADCC-AC7815830B89",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα τριαντάφυλλο μαστίχα",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι ",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 320,
+            "takeAway": 320
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "23FB3C59-E18B-4340-BE6D-ADD5A552F652",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα πορτοκάλι",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζέστη "
+                },
+                {
+                  "name": "Παγωμένη "
+                },
+                {
+                  "name": "Σαντυγι",
+                  "pricing": {
+                    "takeAway": 40
+                  }
+                }
+              ],
+              "name": "Διάφορα ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "A61593F5-DFB5-46E5-9B28-98DE4EB78EA0",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Milkshake σοκολάτα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "03D4B9A1-214F-4D66-B45E-D9D17846D879",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Milkshake Banoffee",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "2C23D13C-CCC0-42C5-A9D8-BD0AC40F50F5",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Milkshake Oreo",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "302C076F-32C6-4F4F-98B0-64AC089695CC",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Milkshake Vanilla",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F30D74B2-E41A-4528-A2E8-545D1C089B6D",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Milkshake Caramel",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "275EC341-FEE5-47C5-8B5F-AD055DEAEEFE",
+          "vatCategory": "softDrink"
+        }
+      ],
+      "name": "Ροφήματα",
+      "uniqueId": "CBC1A992-5C36-4E01-8148-4738D8192E32",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "description": "Φρεσκοστυμμένος",
+          "itemServiceType": "selfProduced",
+          "name": "Φυσικός χυμός πορτοκάλι",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 250,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "38F51844-DF50-492E-9B13-25A1CA37A08D",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "Ανάμεικτα φρούτα",
+          "itemServiceType": "selfProduced",
+          "name": "Φυσικός χυμός ανάμεικτος",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 300,
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3AF1CBFF-7C56-41F6-9541-B2AAA169ED8A",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Ice Tea",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σοδα",
+                  "pricing": {
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Ροδάκινο ",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σοδα",
+                  "pricing": {
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Λεμόνι",
+              "type": "single"
+            },
+            {
+              "isMandatory": false,
+              "items": [],
+              "name": "",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "DD3F87B8-EF2C-4435-A425-8C77EDA0EDE3",
+          "vatCategory": "softDrink"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Ενεργειακά Τσάι ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Ζάχαρη "
+                },
+                {
+                  "name": "Μέλι"
+                }
+              ],
+              "name": "",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "26B96E1A-04D5-429B-A8EE-6B709CF11101",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Χαμομήλι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3C3DEE2D-2237-48F0-A086-4C3126C92620",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Φυσικοί χυμοί & Ροφήματα",
+      "uniqueId": "2AD8FC8C-A210-46A2-A52B-533F04AC2392",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "description": "Μαγιονέζα",
+          "itemServiceType": "selfProduced",
+          "name": "Μπαγκέτα ζαμπόν τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 300,
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "48B9157A-B230-40EC-A365-B6941A43D7FF",
+          "vatCategory": "food"
+        },
+        {
+          "description": "Μαγιονέζα",
+          "itemServiceType": "selfProduced",
+          "name": "Μπαγκέτα γαλοπούλα τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 300,
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D9A1EE2E-DCB7-4ECE-8095-D139B798C058",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Focaccia κοτόπουλο",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 450,
+            "takeAway": 450
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "822868A9-8D59-4C0B-A14C-11AC795D91FC",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Panini  κοτόπουλο πανέ",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 450,
+            "takeAway": 450
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "0E1422D7-1813-4363-884B-CCC3CF8BC160",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κουλούρι πλεξούδα γαλοπούλα Φιλαδέλφεια",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 250,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "9F2286F8-3A93-45F4-B4E7-A60046AC4618",
+          "vatCategory": "food"
+        },
+        {
+          "description": "Ντομάτα, μαγιονέζα",
+          "itemServiceType": "selfProduced",
+          "name": "Κουλούρι πλεξούδα γαλοπούλα γκούντα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "8460C3C9-AA56-4DBB-AEA4-AD82FC23C36E",
+          "vatCategory": "food"
+        },
+        {
+          "description": "Πέστο, ρόκα, ντομάτα",
+          "itemServiceType": "selfProduced",
+          "name": "Κουλούρι πολύσπορο μορταδέλα μοτσαρέλα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 400,
+            "takeAway": 400
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3A6CC9C9-C419-4C74-9161-524C9773A957",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Κουλούρι Θεσσαλονίκης ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 88
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "202C2364-0063-4D0B-956B-5E1F67A31F76",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασινι βιεννέζικο ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "4",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                }
+              ],
+              "name": "Επιλογή",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 70
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "612E0B10-90C6-45A0-9DA9-421386F52D17",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασινι τυρί",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "4",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                }
+              ],
+              "name": "Επιλογή ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 260,
+            "takeAway": 260
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "A30270CC-3C6D-4C46-B663-A504B27B5BFD",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κουλούρι πραλίνα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F7E8B6A1-964C-4E39-869F-765439BD1E8F",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τοστ ζαμπόν τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 200,
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "ECB8DF12-8BF0-40B2-AC0D-245717EE9574",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τοστ γαλοπούλα τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 200,
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "6C235A07-3798-4B17-AA36-13147F8DC7BC",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τυρόπιτα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 180
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "FA243B14-C5DC-4DCC-89F1-DBAB80A64DA8",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τυρόπιτα κουρού",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "FBF8315F-5D56-46AC-8617-C87501A045A3",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τυρόπιτα Φιλαδέλφεια",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "243B8EAC-81AD-48A1-9C41-0BC1B95DC281",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τυρόπιτα ταψιού",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 270,
+            "takeAway": 270
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3762BE0E-A913-408E-9E8C-264B83B1587F",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Σπανακοτυρόπιτα ταψιού",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 270,
+            "takeAway": 270
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "167184FB-F7AB-472C-B3B3-9A2A69D34350",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Μπουγάτσα Σερρών",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 220,
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "7F126AC4-5FB2-46C2-A6CA-E8A8875AA7C3",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Ζαμπονοτυρόπιτα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 260,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F6FAE117-CAEF-41D7-BB49-414895EAA201",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασάν ζαμπόν τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 260,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "98D84CBB-D0C5-4413-85F5-8FD723DCB74D",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Πεϊνιρλί μπέικον",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 260,
+            "takeAway": 280
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D0571AFA-741F-4B30-8A6B-E18942144EBA",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Τυρόπιτα φέτα μέλι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D85A7443-77BB-4BA9-BE26-BA810D6946CA",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Πίτσα σκεπαστή ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D4DB16B0-FD26-4C2F-B558-B0021AA89B33",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Λουκάνικοπιτα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "EA4651A1-B746-4D1A-AE16-C5960440C50E",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Πίτσα special ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 280
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D1683006-4D3A-4915-A8D0-A7302FC1AF10",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Γραβιερόπιτα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4F7092F2-809A-4495-AF97-80F0762B3328",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Φλογέρα Philadelphia ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C785B4B1-6C47-40AD-B7F3-14854208374F",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Μπιφτέκι πίτα",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "176BC9B1-9FC0-461F-AF51-7ED3DD133888",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Μπουγάτσα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F127584D-8C00-418D-86FE-61BE3D125F8B",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Τυρόπιτα κουρού ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "A7F1EE00-D8EA-4EEC-BBF9-745D466917D2",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Κοτόπιτα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 270
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "7CC4F597-B6B8-4AB0-8BE2-D8BA71F855ED",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Κολοκυθόπιτα γλυκιά ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 270
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "BEAE957A-8CBC-40EC-BE27-0A760EC6A856",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Σάντουιτς & Σνακ",
+      "uniqueId": "C2C2F12E-1006-4709-8C55-14CAFCE72358",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασάν βουτύρου",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 200,
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "20BE5C15-88BE-4EA3-91BF-098A45412FB5",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασάν με γέμιση",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Πραλίνα"
+                },
+                {
+                  "name": "Lotus"
+                },
+                {
+                  "name": "Bueno"
+                },
+                {
+                  "name": "Λευκή σοκολάτα"
+                }
+              ],
+              "name": "Γέμιση",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "eatIn": 300,
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CE9F5CFF-DC62-4F01-A4E2-0263F63620C9",
+          "vatCategory": "food"
+        },
+        {
+          "description": "Μαγιονέζα, ντομάτα",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασάν ζαμπόν τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "BAFF1F9E-A74E-4425-BCE5-C4FA772003E7",
+          "vatCategory": "food"
+        },
+        {
+          "description": "Μαγιονέζα, ντομάτα",
+          "itemServiceType": "selfProduced",
+          "name": "Κρουασάν γαλοπούλα τυρί",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 350,
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3F992479-6E03-4AD9-B4E4-04DE5D52CC6E",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Ντόνατς πραλίνα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 100,
+            "takeAway": 100
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "09081DE9-7F43-40CD-BE80-5FED44C2B0F5",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Λουκουμάς",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 100,
+            "takeAway": 100
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4F609AE5-2CD5-4267-BAAC-DB4A9A77D635",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κέικ ανάμεικτο",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 150,
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "39462FB7-AD59-4C24-B682-672A162882F6",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κέικ πορτοκάλι",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 150,
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C2315BC6-0E08-47EC-9767-5A47C3BD7CE4",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Soft cookie βανίλια",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "AB0847B7-4578-4FF9-B17B-7727EB522FBD",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Soft cookie σοκολάτα",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "DBC2C3C5-0A9D-4C3C-AED7-77ADF96954CC",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Τάρτα λεμόνι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "B2E9A227-CB76-453F-ACD5-9D8FB1A72DF6",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Muffin καραμέλα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4387C9F5-F91D-4F83-A03B-6234CE4F87E9",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Muffin Σοκολάτα",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CFB02FCD-B583-4D60-B84E-A8A306C2C620",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Λυχναράκι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 100
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "A2A55612-ED26-4AC0-B7A8-48FE8B361360",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Cinnamon roll lotus ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 400
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "E7321442-FB51-40DF-85DE-A313B161CA30",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Cinnamon roll Slavic",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C2B7390B-AF6D-44F7-9E4D-D4FDA24DF417",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Κρουασάν & Γλυκά",
+      "uniqueId": "D5C78A7D-B197-4397-A54B-B34C521478DB",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κριτσίνια πολύσπορα",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 250,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "5B3D6308-8744-46D5-9E67-A20881FFDD1D",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κριτσίνια καρότου",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 250,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4150A515-473F-439B-A580-73FA1987D1CD",
+          "vatCategory": "food"
+        },
+        {
+          "description": "",
+          "itemServiceType": "selfProduced",
+          "name": "Κριτσίνια κανέλας",
+          "optionGroups": [],
+          "pricing": {
+            "eatIn": 250,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CD64D583-F6E7-471E-A97C-3115D9F97FF2",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Μπάρα δημητριακών ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 300
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C08EBDB1-B193-48A8-BD5B-8A58B2D2D9D5",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Σνακ Υγιεινά",
+      "uniqueId": "7D316970-3746-4923-B03A-F554F27BDE6E",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Λεμονάδα ",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Σόδα",
+                  "pricing": {
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Σόδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "B7CF8C22-1EC6-401A-B8BE-115A44361C8A",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Λεμονάδα χωρίς ζάχαρη ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σόδα",
+                  "pricing": {
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Σόδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "DF345E64-FA4A-4324-A5D3-8C9457E9B560",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Ροδάκιναδα ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σόδα"
+                }
+              ],
+              "name": "Σόδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "183396AB-B250-4CCB-94D2-2AB29A363F44",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Ροζ λεμονάδα χωρίς ζάχαρη ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σοδα"
+                }
+              ],
+              "name": "Σόδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "1E092E57-5F10-49A7-83FA-47295750D01C",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Μανταριναδα ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σόδα"
+                }
+              ],
+              "name": "Σόδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "947F9683-715B-4A05-89C4-C9C62830F8A8",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Κερασαδα ",
+          "optionGroups": [
+            {
+              "isMandatory": true,
+              "items": [
+                {
+                  "name": "Σόδα"
+                }
+              ],
+              "name": "Σόδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "39A4DFB5-D2C4-4CB3-A59E-F74C117E797D",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Ροζ λεμονάδα ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σόδα",
+                  "pricing": {
+                    "takeAway": 0
+                  }
+                }
+              ],
+              "name": "Σόδα ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "9CA6CFAA-BDC8-4CCD-9AE7-0B96CC70B48D",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Πανδαισία ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σοδα"
+                }
+              ],
+              "name": "Σοδα",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 350
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F1090E6E-DF66-47E0-B2E1-F23A1AAE397D",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Gia giamas ",
+      "uniqueId": "7ECC0562-8E17-489F-BC0A-C8FB1A63AA01",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "description": "Επιλογή γεύσης",
+          "itemServiceType": "selfProduced",
+          "name": "Γρανίτα",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λεμόνι "
+                },
+                {
+                  "name": "Φράουλα"
+                },
+                {
+                  "name": "Πεπόνι"
+                },
+                {
+                  "name": "Μάνγκο"
+                },
+                {
+                  "name": "Τσιχλόφουσκα"
+                },
+                {
+                  "name": "Motion"
+                },
+                {
+                  "name": "Ανανάς"
+                },
+                {
+                  "name": "Passion fruit"
+                },
+                {
+                  "name": "Φρούτα του δάσους"
+                },
+                {
+                  "name": "Ροδάκινο"
+                }
+              ],
+              "name": "Γεύσεις",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "eatIn": 250,
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "326CE242-8DFB-44BE-91E4-1A1160F475F0",
+          "vatCategory": "softDrink"
+        }
+      ],
+      "name": "Γρανίτες",
+      "uniqueId": "3ED8014A-92BE-48A2-86D1-575D8BD751C4",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Νερό 0,5 ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 50
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F01848F6-0C95-42AE-8012-520BCF8F4959",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Coca Cola ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "8BFD501B-CC69-4DF4-9E93-9B50EDA4675D",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Coca Cola Zero ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "299F365C-0B33-4E7E-836A-F4E144553AA6",
+          "vatCategory": "softDrink"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fanta πορτοκάλι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "6374AF1E-BE64-42E7-ABE3-485E2397C412",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fanta μπλε",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "39CDBFCA-4B32-4ACD-9973-5242AEFC236C",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fanta λεμόνι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "178681B5-303A-47C7-90C4-5635A7993492",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fanta exotic",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "155B104C-AA48-465B-9222-F167B0E1B8CD",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fanta crimson cherry ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "2039808C-DA69-4A38-BF93-5D584E6F6982",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Sprite",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CBD41D58-7DE9-4545-9087-87573C2187C1",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Λουξ βύσσινο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "50D0868E-2991-4E41-9C51-4E03521A998A",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Λουξ λεμόνι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "7275CCF5-A206-4934-9E14-A563AACC318B",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fuse tea λεμόνι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D6FD83DB-6470-4510-9E54-BDB732C615CE",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fuse tea ροδάκινο",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F9630370-F148-487F-98FB-6624660778B0",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Schweppes Πορτοκάλι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "8B206AC9-2470-4DF6-BD9D-256E195006DB",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Schweppes pink grapefruit",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "2F34F806-1784-45DD-B50E-FE3ABED30518",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Schweppes ρόδι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "5B230675-D364-42A5-8D32-6D013FE08BA1",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Hell clasic",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "AF05E1E5-DEE8-42D4-AE83-A7926B20C64E",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Hell apple ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "949A395F-C916-42CA-ABED-46F10F0E9766",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Hell watermelon ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "08ED22B1-3AD3-417E-8B63-F16C3A16ED14",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Hell zero ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "963F5E7C-25C8-4BB6-A270-93D05875A581",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Red bull ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "17F68FAD-7CD5-4721-8E28-AEFE279B6DF7",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Red bull zero ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "E86F78BB-CA9E-4FAD-9842-D339FF40F130",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Monster πράσινο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CB61E327-9EC6-4E2D-AB4F-6DB580663A4A",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Monster μπλε ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D7D259D7-5D4F-4F95-B387-64B6DB65C0C0",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Monster άσπρο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "C9D303EF-55CC-46E6-BCB8-6E58AF3ECB24",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Monster ροζ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "08660B9B-1198-4FC4-8DAB-2A9961A3D0F3",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Frulite μανταρίνι σαγκουίνι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D62D2BD4-416C-489A-811A-102F1B0F7822",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Frulite φράουλα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "7BD4F413-CFAA-4B92-9828-F89CE04BB14F",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Frulite καρύδα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 220
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "E554607A-98B3-416C-8D10-CF5137F66ADB",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Frulite boost ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 280
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "1A49F851-8355-4FAA-BA8C-695646D1A777",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Frulite boost orange nectarine ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 280
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "0D96B612-F2DC-4308-B814-F7B865BBE75D",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Ροδοπακι",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CD2819B1-DF13-4D27-9A89-6B6484103AA7",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Amita μπλε ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D111EABF-D96F-4EBF-AF0E-7D5D605AD5F0",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Αmita βύσσινο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "22944D71-9064-4B4B-847F-3C09A01395BF",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Αμιτα ροδάκινο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 150
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "7962B14A-A934-4087-9DAD-F596B9A096E7",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Αμιτα motion ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "595DD1F8-79B6-41B4-80FF-E1959FEF5B56",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Fix 0.3",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "37FC6D8F-9180-4D43-AD8B-4656CA2A9D7F",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Corona ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "895D6CD5-57F9-42FE-851E-42BCE363B2A0",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Τειον λεμόνι χαμομήλι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "23050FFF-6184-4D8F-ABB3-5D300F66F981",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Lemonodasos λεμόνι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "1706DCED-CE9B-4CB3-A1AC-8CDF34B2FAB1",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Τειον ιβίσκος κόκκινα φρούτα ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "21C50C37-05E2-4685-95FF-CAC9E18F8016",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Lemonodasos pink lemonade ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "4AA17B5A-EFA1-49C8-9779-3729ADD6722C",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Τειον λεμόνι πράσινο τσάι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "1283E57F-D23E-40AD-9C70-CCFB3EB80233",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Τειον άσπρο τσάι ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "2084A66F-EFDD-4F37-BEC5-FFBCFADF9228",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Lemonodasos με ιβίσκο ",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 301
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "3E2BCDAE-1FBB-4BD8-8185-A9BEC53BF70A",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Αναψυκτικά ",
+      "uniqueId": "31971F6E-8E94-481F-8493-30549419DE45",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Βανίλια",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Χωνάκι "
+                },
+                {
+                  "name": "Κύπελο"
+                }
+              ],
+              "name": "Κυπελάκι ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "E34DF8E0-E5A1-4F06-8E42-6DCBB01F4C9F",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Σοκολάτα",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Κυπελλο "
+                },
+                {
+                  "name": "Χωνάκι "
+                }
+              ],
+              "name": "Επιλογή ",
+              "type": "single"
+            }
+          ],
+          "pricing": {
+            "takeAway": 200
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "CC08E5C9-BFE0-4AC0-8463-526AFEC050BF",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Παγωτό soft",
+      "uniqueId": "DB3944F6-C340-4532-84A3-62ED6EC017D2",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "itemServiceType": "selfProduced",
+          "name": " Μπυρα Μικρό",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "8FD599EB-5D40-48B7-9C3D-31313F76DD4D",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Μπυρα Μεγάλο",
+          "optionGroups": [],
+          "pricing": {
+            "takeAway": 400
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F2FFFC9F-B613-4D70-96B9-F5C5C76710F6",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Ουίσκι ",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Special",
+                  "pricing": {
+                    "takeAway": 800
+                  }
+                },
+                {
+                  "name": "Coca Cola"
+                },
+                {
+                  "name": "Σόδα"
+                },
+                {
+                  "name": "Νερό "
+                },
+                {
+                  "name": "Φιάλη ",
+                  "pricing": {
+                    "takeAway": 6000
+                  }
+                },
+                {
+                  "name": "Φιάλη special",
+                  "pricing": {
+                    "takeAway": 8000
+                  }
+                }
+              ],
+              "name": "Επιλογές",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "takeAway": 600
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "F486E7DD-4C67-43AE-85CC-58874E30C9FC",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Βότκα",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Special",
+                  "pricing": {
+                    "takeAway": 800
+                  }
+                },
+                {
+                  "name": "Λεμόνι "
+                },
+                {
+                  "name": "Πορτοκάλι "
+                },
+                {
+                  "name": "Βύσσινο"
+                },
+                {
+                  "name": "Γκρειφρουτ "
+                },
+                {
+                  "name": "Red bull",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                },
+                {
+                  "name": "Φιάλη ",
+                  "pricing": {
+                    "takeAway": 6000
+                  }
+                },
+                {
+                  "name": "Φιάλη special",
+                  "pricing": {
+                    "takeAway": 8000
+                  }
+                }
+              ],
+              "name": "Επιλογή",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "takeAway": 600
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "834A328E-9C48-4B85-B246-38AA74F2A7D9",
+          "vatCategory": "food"
+        },
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Gin",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λεμόνι"
+                },
+                {
+                  "name": "Πορτοκάλι"
+                },
+                {
+                  "name": "Γκρειφρουτ"
+                },
+                {
+                  "name": "Tonic"
+                },
+                {
+                  "name": "Σόδα"
+                },
+                {
+                  "name": "Φιάλη",
+                  "pricing": {
+                    "takeAway": 6000
+                  }
+                },
+                {
+                  "name": "Φιάλη special",
+                  "pricing": {
+                    "takeAway": 8000
+                  }
+                }
+              ],
+              "name": "Επιλογή ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "takeAway": 600
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "D3406BE8-9A02-4232-8C8C-754D67631E7A",
+          "vatCategory": "alcoholicDrink"
+        }
+      ],
+      "name": "Ποτα ",
+      "uniqueId": "A77A291B-75D6-46CB-86A7-19A2F6D9056A",
+      "viewType": "smallTile"
+    },
+    {
+      "dishes": [
+        {
+          "itemServiceType": "selfProduced",
+          "name": "Βάση βάφλας",
+          "optionGroups": [
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Πραλίνα φουντουκιού ",
+                  "pricing": {
+                    "takeAway": 120
+                  }
+                },
+                {
+                  "name": "Λευκή ",
+                  "pricing": {
+                    "takeAway": 120
+                  }
+                },
+                {
+                  "name": "Μπουενο ",
+                  "pricing": {
+                    "takeAway": 120
+                  }
+                },
+                {
+                  "name": "Lotus",
+                  "pricing": {
+                    "takeAway": 150
+                  }
+                },
+                {
+                  "name": "Φράουλα",
+                  "pricing": {
+                    "takeAway": 120
+                  }
+                }
+              ],
+              "name": "Πραλινες",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Λευκό μπισκότο ",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                },
+                {
+                  "name": "Μπισκότο Oreo",
+                  "pricing": {
+                    "takeAway": 120
+                  }
+                }
+              ],
+              "name": "Μπισκότο ",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Φράουλα ",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                },
+                {
+                  "name": "Μπανάνα ",
+                  "pricing": {
+                    "takeAway": 80
+                  }
+                }
+              ],
+              "name": "Φρούτα ",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Σοκολάτα ",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                },
+                {
+                  "name": "Βανίλια ",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                },
+                {
+                  "name": "Ανάμεικτο ",
+                  "pricing": {
+                    "takeAway": 200
+                  }
+                }
+              ],
+              "name": "Παγωτό",
+              "type": "multiple"
+            },
+            {
+              "isMandatory": false,
+              "items": [
+                {
+                  "name": "Μέλι",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                },
+                {
+                  "name": "Καρύδια",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                },
+                {
+                  "name": "Φυστίκι",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                },
+                {
+                  "name": "Γιαούρτι ",
+                  "pricing": {
+                    "takeAway": 100
+                  }
+                }
+              ],
+              "name": "Άλλη επιλογή ",
+              "type": "multiple"
+            }
+          ],
+          "pricing": {
+            "takeAway": 250
+          },
+          "pricingDisplayType": "basePrice",
+          "uniqueId": "ED502DD9-E6FF-43B1-B53F-3C83B0D6E701",
+          "vatCategory": "food"
+        }
+      ],
+      "name": "Βαφλα ",
+      "uniqueId": "3E32D750-D259-422A-B23B-DCD60C45310F",
+      "viewType": "smallTile"
+    }
+  ],
+  "name": "Menu"
+}

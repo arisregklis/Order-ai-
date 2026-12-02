@@ -1,0 +1,22 @@
+{
+  "name": "order-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "db:migrate:local": "wrangler d1 migrations apply voice_orders --local",
+    "db:seed:local": "wrangler d1 execute voice_orders --local --file=seed/seed.sql",
+    "menu:import": "node scripts/import-menu.ts",
+    "db:menu:local": "wrangler d1 execute voice_orders --local --file=seed/menu.sql",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.2",
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.170.0"
+  }
+}

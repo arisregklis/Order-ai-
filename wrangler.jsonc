@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "order-ai",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "voice_orders",
+      // Placeholder for local development. No Cloudflare resource has been created.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": {
+    // "fake" never calls an AI service. Other values: "openai" or "gemini" (keys go in .env, never here).
+    "AI_PROVIDER": "fake",
+    // TODO(launch blocker): staff access control is undecided. Staff routes stay closed unless
+    // STAFF_ACCESS_MODE is "dev-open" (set in .env for local use) AND the host is localhost.
+    "STAFF_ACCESS_MODE": "closed",
+    "STT_MODEL": "gpt-transcribe",
+    "LLM_MODEL": "gpt-6-luna",
+    "GEMINI_MODEL": "gemini-3.5-flash-lite",
+    "STAFF_OFFLINE_SEC": "30",
+    "MAX_AUDIO_BYTES": "524288",
+    "MAX_AUDIO_SECONDS": "20",
+    "MAX_VOICE_CALLS_PER_DAY": "300",
+    "MAX_OPEN_ORDERS_PER_TABLE": "3",
+    "MAX_LINES_PER_DRAFT": "20",
+    "ACCEPT_TIMEOUT_SEC": "180",
+    "UNANSWERED_CLOSE_SEC": "900",
+    "DRAFT_TTL_MIN": "15",
+    "DRAFT_KEEP_HOURS": "24",
+    "TRANSCRIPT_RETENTION_DAYS": "30"
+  }
+}
