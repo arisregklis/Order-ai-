@@ -2,7 +2,7 @@
 
 Voice ordering for cafés. A customer scans a QR code at a table, says their order in Greek or taps it on the menu, confirms it on screen, and staff accept it on the shop's own web page.
 
-> **Status:** design stage, nothing built yet. This repository currently holds the specification (v0.4 draft, 1 Dec 2026).
+> **Status:** working prototype for local testing (not deployed, staff login not built yet). Specification v0.4 draft, 1 Dec 2026.
 
 **Full specification:** [Architecture & API specification](voice-ordering-api.md)
 
@@ -120,3 +120,42 @@ About **$1.75 per month** in AI usage for 1,000 orders with 20 seconds of speech
 4. Pilot in one shop for two weeks.
 
 Choices still to be made are listed under [Open decisions](voice-ordering-api.md#15-open-decisions).
+
+## How to run it
+
+You need [Node.js](https://nodejs.org) 22 or newer.
+
+**First time only**, in the project folder:
+
+```bash
+npm install
+npm run db:migrate:local   # creates the local database
+npm run db:seed:local      # adds tables 1, 2 and 7 and the café menu
+cp .env.example .env       # settings; AI_PROVIDER=fake works without any key
+```
+
+**Every time:**
+
+```bash
+npm run dev
+```
+
+Then open:
+
+- Staff page: http://localhost:8787/staff. Tap **Έναρξη βάρδιας** first, because customers can't order until a shift is started.
+- Customer page (table 7): http://localhost:8787/t/7?k=dev-token-7
+
+Stop it with **Ctrl+C**.
+
+**Voice:** set `AI_PROVIDER=gemini` or `openai` in `.env` and add the matching key there (never in code or chat). Restart `npm run dev` after changing `.env`. With `fake`, every recording returns the fixed text in `FAKE_TRANSCRIPT`.
+
+**On a phone:** the microphone needs an HTTPS link. Install [cloudflared](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/) and use two Terminal windows:
+
+```bash
+npm run dev -- --ip 0.0.0.0                       # window 1
+cloudflared tunnel --url http://127.0.0.1:8787    # window 2: prints https://….trycloudflare.com
+```
+
+Open the printed link on the phone with `/t/7?k=dev-token-7` added to the end. The link changes every time and works only while both windows run; don't share it. Without voice, the phone can also use `http://<your Mac's Wi-Fi address>:8787/t/7?k=dev-token-7` on the same Wi-Fi. The staff page opens only on the computer itself (localhost) for now.
+
+**Checks:** `npm test` runs the tests and `npm run typecheck` checks the code. More detail is in [DEVELOPMENT.md](DEVELOPMENT.md).

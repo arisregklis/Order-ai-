@@ -220,6 +220,12 @@ function note(text) {
   $('live').textContent = text || ''; $('sr').textContent = text || ''; clearTimeout(liveTimer);
   if (text) liveTimer = setTimeout(() => { $('live').textContent = ''; $('sr').textContent = ''; }, 4000);
 }
+// Voice: something was heard but not matched to the menu. Show what we heard and ask again.
+function notFoundText(nf) { return nf.map((x) => '«' + x + '»').join(', ') + ' δεν είναι στο μενού ή δεν σας καταλάβαμε σωστά. Δοκιμάστε ξανά.'; }
+function heardText(d) {
+  const nf = d.not_found || [];
+  return 'Ακούσαμε: «' + d.heard + '». ' + (nf.length ? notFoundText(nf) : 'Δεν σας καταλάβαμε σωστά ή δεν είναι στο μενού. Δοκιμάστε ξανά.');
+}
 function showError(e) { note(''); say(e.message); if (e.data && e.data.draft) { draft = e.data.draft; refresh(); } }
 function setRec(state) {
   busy = state === 'busy';
@@ -445,7 +451,7 @@ function orderSheet() {
     if (!openDraft()) { body.append(el('p', 'Η παραγγελία σας είναι άδεια. Διαλέξτε από το μενού ή πείτε την με τη φωνή.', 'muted')); return; }
     if (draft.transcript) body.append(el('p', 'Ακούσαμε: «' + draft.transcript + '»', 'muted small'));
     const ul = el('ul', null, 'lines'); for (const l of draft.lines) ul.append(lineRow(l)); body.append(ul);
-    if (draft.not_found.length) body.append(el('p', 'Δεν είναι στο μενού: ' + draft.not_found.join(', '), 'muted'));
+    if (draft.not_found.length) body.append(el('p', notFoundText(draft.not_found), 'muted'));
     if (draft.unavailable.length) body.append(el('p', 'Εξαντλήθηκε: ' + draft.unavailable.join(', '), 'muted'));
     const del = el('div', null, 'row'); del.style.marginTop = '1rem';
     if (!confirmDelete) { const x = el('button', 'Διαγραφή παραγγελίας', 'quiet'); x.dataset.k = 'del'; x.onclick = () => { confirmDelete = true; sheetFill(); }; del.append(x); }
@@ -614,7 +620,13 @@ $('rec').onclick = async () => {
     try {
       draft = await api('POST', '/api/voice', fd); voiceFailures = 0; setRec('idle'); note('Η παραγγελία ενημερώθηκε.'); updateBar();
       if (draft.question) questionSheet(); else orderSheet();
-    } catch (e) { voiceFailures++; setRec('idle'); showError(e); }
+    } catch (e) {
+      setRec('idle');
+      // Heard but not matched: the customer should simply try again, so it doesn't count toward
+      // switching voice off.
+      if (e.data && e.data.code === 'not_understood' && e.data.heard) { note(''); say(heardText(e.data)); return; }
+      voiceFailures++; showError(e);
+    }
   };
   recorder.start(); setRec('recording');
 };

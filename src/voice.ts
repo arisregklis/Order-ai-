@@ -57,7 +57,7 @@ export async function handleVoice(ctx: Ctx, tableId: number, req: Request): Prom
   draft.used_voice = true;
   const changed = applyModelOps(draft, menu, parsed, ctx.cfg.maxLinesPerDraft);
   if (!changed && draft.lines.length === 0) {
-    throw new ApiError('not_understood', { not_found: draft.not_found, unavailable: draft.unavailable });
+    throw new ApiError('not_understood', { heard: transcript, not_found: draft.not_found, unavailable: draft.unavailable });
   }
   if (!(await saveDraft(ctx, draft))) {
     throw new ApiError('changed', { draft: renderDraft(await loadDraft(ctx, tableId, draft.id), menu) });
