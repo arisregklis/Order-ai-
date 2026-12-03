@@ -70,6 +70,7 @@ describe('POST /api/voice', () => {
     const r = await voice();
     expect(r.status).toBe(422);
     expect(r.json.error.not_found).toEqual(['πίτσα μαργαρίτα']);
+    expect(r.json.error.heard).toBe('Θέλω ένα banoffee'); // shown back to the customer
     expect((await env.DB.prepare('SELECT COUNT(*) AS n FROM drafts').first<{ n: number }>())!.n).toBe(0);
   });
 
